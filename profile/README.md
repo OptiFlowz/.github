@@ -1,76 +1,44 @@
-## OptiFlowz
+# <sub><img src="https://optiflowz.com/logo.webp" width="34" height="34" alt=""></sub> OptiFlowz
 
-<p align="center">
-  <img src="https://videocorner.eaes.eu/assets/OptiFlowzLogo-BavtJSU9.webp" alt="OptiFlowz Logo" width="180"/>
-</p>
+We’re a software team in Serbia building video platforms, websites, and automation tools.
 
-<p align="center">
-  <strong>Automation systems designed for scale</strong>
-</p>
+<a href="https://optiflowz.com/services/custom-video-platform"><img src="https://optiflowz.com/services/CustomVideoPlatformBanner-v2.webp" width="32.5%" alt="Explore our video platform"></a>
+<a href="https://optiflowz.com/services/web-design-and-development"><img src="https://optiflowz.com/services/WebDesignBanner-v2.webp" width="32.5%" alt="Explore web design and development"></a>
+<a href="https://optiflowz.com/services/business-automation"><img src="https://optiflowz.com/services/BuAutomationBanner-v2.webp" width="32.5%" alt="Explore business automation"></a>
 
----
+### Featured project
 
-## About
+<table>
+<tr>
+<td width="52%" valign="middle">
+<a href="https://videocorner.eaes.eu/">
+<img src="https://optiflowz.com/eaes-mockup-v2.webp" width="100%" alt="EAES Video Corner lecture player with chapters and a searchable video library">
+</a>
+</td>
+<td width="48%" valign="middle">
 
-OptiFlowz builds automation systems that help companies operate more efficiently and scale without friction.
+**EAES Video Corner**
 
-We focus on replacing manual processes with reliable, well-structured systems powered by modern technologies and AI.
+Months after a congress, a surgeon can remember a technique but forget which talk covered it. Video Corner lets members search the lecture library and jump to the moment they need.
 
----
+Built for the European Association for Endoscopic Surgery, on the association’s own domain.
 
-## What we do
+[Visit Video Corner ↗](https://videocorner.eaes.eu/)
 
-**Automation**
-Design and implementation of systems that reduce repetitive work and improve operational efficiency.
+</td>
+</tr>
+</table>
 
-**Web platforms**
-Development of fast, scalable web applications tailored to business needs.
+### Inside the video platform
 
-**Video infrastructure**
-Custom-built platforms for streaming, education, and large-scale content delivery.
+**Search the transcript.** Find a topic across a library of recordings and open the relevant passage in the player.
 
----
+**Publish in 100+ languages.** Offer subtitles and dubbing. Our speech work includes adapting open-source models for dubbing and text-to-speech.
 
-## Approach
+**Build a course from a recording.** Add chapters and quizzes, issue certificates, and see how far members get.
 
-We keep things simple:
-
-1. Understand the business and its bottlenecks
-2. Design a system that removes unnecessary complexity
-3. Build and integrate with existing tools
-4. Continuously optimize for performance and scale
-
----
-
-## Technology
-
-```
-Frontend: React, Next.js
-Backend: Node.js, Python
-Cloud: AWS, Docker
-AI: Modern LLM integrations and automation tools
-```
+[Explore the platform ↗](https://optiflowz.com/services/custom-video-platform) · [Read the release notes ↗](https://optiflowz.com/services/custom-video-platform/release-notes)
 
 ---
 
-## Selected work
-
-* Educational platforms with integrated video systems
-* Automated certification and workflow tools
-* Custom internal systems for scaling operations
-
----
-
-## Website
-
-[https://optiflowz.com](https://optiflowz.com)
-
----
-
-## Contact
-
-If you're interested in working together or building something similar, feel free to reach out.
-
----
-
-If you want, I can push this further into a **super minimal (almost Apple-style)** or a **more bold YC/startup tone** depending on how you want to position OptiFlowz (premium agency vs fast-moving startup).
+[optiflowz.com](https://optiflowz.com/) &nbsp; · &nbsp; [office@optiflowz.com](mailto:office@optiflowz.com)
